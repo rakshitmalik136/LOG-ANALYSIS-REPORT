@@ -62,6 +62,15 @@ Log_Analyzer_Tool/
 ```bash
 ./script.sh sample.log warning
 ```
+---
+
+## Cron
+
+**Schedule the job with cron**
+```bash
+crontab -e
+*/5 * * * * ./script.sh <log_file> <keyword> 
+```
 
 ---
 
